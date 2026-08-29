@@ -1,0 +1,9 @@
+﻿node_modules/
+.next/
+vendor/
+__pycache__/
+.env
+.env.local
+.DS_Store
+certs/*.key
+certs/*.crt
