@@ -1,13 +1,13 @@
-﻿# 🚀 docker-https-architecture
+﻿# 🐳 Docker HTTPS Architecture
 
-> Este repositorio es una muestra técnica de nivel avanzado centrada en la arquitectura y el despliegue moderno.
+> **Infraestructura DevOps** contenerizada, segura y lista para producción.
 
-Arquitectura de despliegue contenerizada utilizando Docker y Docker Compose. Incluye configuración de servidores web Nginx como proxy inverso y encriptación segura mediante certificados HTTPS autogenerados.
+Este proyecto demuestra habilidades sólidas en el área de sistemas y despliegue, montando una arquitectura completa utilizando contenedores.
 
-## 💡 Habilidades Demostradas
-- **Infraestructura y DevOps:** Despliegue, contenerización y seguridad.
-- **Integración API / LLMs:** Manejo de servicios externos y bases de datos en la nube.
-- **Arquitectura Escalable:** Preparado para entornos de producción.
+## 🏗️ Topología del Sistema
+- **Contenedores Docker:** Aislamiento de servicios (Frontend, Backend, Proxy).
+- **Proxy Inverso (Nginx):** Enrutamiento eficiente de peticiones y balanceo de carga.
+- **Seguridad (HTTPS):** Configuración de certificados TLS/SSL (autogenerados para este entorno de prueba) asegurando el tráfico.
+- **Orquestación (Docker Compose):** Gestión declarativa de la infraestructura como código (IaC).
 
----
-*Diseñado y desarrollado por Pablo Correa*
+*Este repositorio prueba conocimientos que van más allá del código, asegurando que las aplicaciones puedan ser puestas en producción de forma robusta y segura.*
